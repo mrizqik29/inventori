@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.background {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* supaya logo tidak melebihi layar */
+}
+
+.logo-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;        /* sesuaikan ukuran logo */
+  height: auto;
+  opacity: 100%;        /* transparan supaya tidak mengganggu */
+  z-index: 0;          /* berada di belakang */
+}
+
+body.login-page {
+  background: linear-gradient(
+    to bottom,
+    #001f33 0%,
+    #003b4d 40%,
+    #003b4d 60%,
+    #001f33 100%
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  font-family: 'Poppins', sans-serif;
+  max-width: 600px;       /* diperbesar dari 400px */
+  z-index: 1;
+  width: 90%;             /* responsif untuk layar kecil */
+  margin: auto;
+  padding: 3rem;          /* diperbesar dari 2rem */
+  border-radius: 20px;    /* sedikit lebih bulat */
+  background: #c9c4c43f;
+  box-shadow: 6px 6px 6px 0 #1f26875e;
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+  border: 2px solid #ffffff69;
+  color: #ffffff;
+}
+
+.login-container h1 {
+  text-align: center;
+  color: #00E0FF;
+  font-size: 2.5rem;       /* diperbesar */
+}
+
+.login-container h2 {
+  text-align: center;
+  color: white;
+  font-size: 1.5rem;       /* sedikit lebih besar */
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  padding: 0.7rem;         /* lebih besar */
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.432);
+  color: white;
+  font-size: 1rem;
+}
+
+.login-container input::placeholder {
+  color: #ffffff8a;
+}
+
+.login-container button {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 12px;
+  background: rgba(236, 234, 234, 0.24);
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #00E0FF;
+  color: #000000;
+}
+
+.login-container label {
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.login-container .input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.login-container .input-group label {
+  margin-bottom: 0.4rem;
+  color: white;
+  font-weight: bold;
+}
+
+.login-container .input-group input {
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px;
+  background: #ffffff4b;
+  backdrop-filter: blur(10px);
+  color: #161414;
+  box-shadow: 4px 4px 4px 0 #1f26875e;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Checkbox custom */
+/* Container Remember Me */
+.login-container .remember-me {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* jarak antara checkbox dan label */
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+/* Custom Checkbox */
+.remember-me input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;       /* ukuran lebih besar */
+  height: 20px;
+  border: 2px solid #00E0FF;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+/* Tanda centang */
+.remember-me input[type="checkbox"]::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 6px;
+  width: 5px;
+  height: 10px;
+  border: solid #00E0FF;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.remember-me input[type="checkbox"]:checked::after {
+  opacity: 1;
+}
+
+/* Label agar clickable dan sejajar */
+.remember-me label {
+  cursor: pointer;
+  user-select: none;
+}
+

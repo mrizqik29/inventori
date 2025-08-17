@@ -1,0 +1,58 @@
+.loading-indicator {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0;
+  font-weight: bold;
+  font-size: 16px;
+  color: #fff8f8;
+}
+
+.loading-indicator .wave-dots {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.loading-indicator .wave-dots div {
+  width: 14px;
+  height: 14px;
+  margin: 0 6px;
+  background-color: #3498db;
+  border-radius: 50%;
+  animation: waveSmooth 1s ease-in-out infinite;
+}
+
+.loading-indicator .wave-dots div:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.loading-indicator .wave-dots div:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.loading-indicator .wave-dots div:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes waveSmooth {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.5;
+  }
+  25% {
+    transform: translateY(-15px) scale(1.2);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(0) scale(1);
+    opacity: 0.7;
+  }
+  75% {
+    transform: translateY(-7px) scale(1.1);
+    opacity: 0.9;
+  }
+}

@@ -1,0 +1,410 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #001f33, #003b4d);
+  border-radius: 12px;
+  font-family: 'Roboto', sans-serif;
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #00E0FF;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(0, 224, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+th, td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #00E0FF44;
+  text-align: left;
+}
+
+th {
+  background-color: #00E0FF;
+  color: #000000;
+  font-weight: 600;
+}
+
+tr:hover {
+  background-color: rgba(0, 224, 255, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+td {
+  color: #ffffff;
+}
+
+.button{
+  width: 230px;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 10px;
+  background: rgba(236, 234, 234, 0.24);
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button:hover{
+      background-color: #00E0FF;
+  color: #000000;
+}
+
+.button-search{
+  margin-top: 20px;
+  padding: 0.5rem;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  background: #eceaea3d;
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-search:hover{
+      background-color: #00E0FF;
+  color: #000000;
+}
+
+.button-close{
+  margin-top: 20px;
+  padding: 0.5rem;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  background: #da0303b9;
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-close:hover{
+      background-color: #00E0FF;
+  color: #000000;
+}
+
+.button-export{
+  margin-top: 20px;
+  margin-left: 380px;
+  padding: 0.5rem;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  background: #0bc504c9;
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-export:hover{
+      background-color: #00E0FF;
+  color: #000000;
+}
+
+.button-reset{
+  margin-top: 20px;
+  padding: 0.5rem;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  background: #f13d3db6;
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.button-reset:hover{
+      background-color: #00E0FF;
+  color: #000000;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: #003b4d;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  color: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #00e0ff88;
+  background-color: #001f33;
+  color: white;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 12px;
+}
+.label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 180px;
+  flex: 1;
+}
+
+input[type="date"] {
+  color: white;
+  background-color: transparent; /* opsional */
+}
+
+/* Untuk mengatur warna ikon kalender (di beberapa browser seperti Chrome) */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* ubah ikon jadi putih */
+}
+
+.input-field {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #00e0ff88;
+  background-color: #001f33;
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #00E0FF;
+  box-shadow: 0 0 5px #00E0FF;
+}
+
+.search-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+
+.modal-content select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #00e0ff88;
+  background-color: #001f33;
+  color: white;
+  appearance: none; /* untuk menghilangkan style default browser */
+  font-family: 'Roboto', sans-serif;
+}
+
+.search-container {
+  display: flex;
+  flex-direction: column;
+  /* gap: 1px; */
+  margin-bottom: 20px;
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  /* justify-content: space-between; */
+}
+
+.dropdown-btn {
+  background-color: #3498db;
+  color: white;
+  padding: 10px 20px; /* kecilkan padding */
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px; /* font lebih kecil */
+  width: auto; /* biar nggak ikutin lebar tombol umum */
+  height: auto;
+  line-height: normal;
+}
+
+.dropdown-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  overflow: visible !important; /* pastikan anaknya boleh keluar */
+}
+
+/* Tombol dropdown */
+.dropdown > .button {
+  background-color: #3498db;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Isi dropdown (sembunyi default) */
+.dropdown-content {
+  position: absolute;
+  background: white;
+  min-width: 140px;
+  border-radius: 6px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  z-index: 99999;
+}
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  color: #333;
+  text-decoration: none;
+}
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+
+/* Tampilkan dropdown saat hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Agar icon ⋮ tetap rapi */
+.dropdown > .button:hover {
+  background-color: #2980b9;
+}
+
+/* Bungkus tabel agar bisa scroll horizontal */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Supaya tabel tetap rapi saat scroll */
+.table-wrapper table {
+  min-width: 900px; /* minimal lebar tabel */
+}
+
+.button-add{
+  margin-top: 20px;
+  padding: 0.5rem;
+  width: 200px;
+  border: none;
+  border-radius: 10px;
+  background: #eceaea3d;
+  border: 3px solid #f1efef59;
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-left: 35rem;
+}
+
+.button-add:hover{
+      background-color: #00E0FF;
+  color: #000000;
+}
+
+
+
+
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+
+  th {
+    display: none;
+  }
+
+  td {
+    position: relative;
+    padding-left: 50%;
+    color: #ffffff;
+    background-color: rgba(0, 224, 255, 0.05);
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 16px;
+    top: 12px;
+    font-weight: bold;
+    color: #00E0FF;
+  }
+}
